@@ -1,0 +1,8 @@
+{
+  "name": "Humanapp",
+  "description": "A Spotify-inspired offline music player optimized for local audio libraries with gesture navigation, vibrant orange theme, equalizers, and playlists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
